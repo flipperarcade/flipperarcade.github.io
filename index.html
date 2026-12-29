@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#05030f">
+<meta name="description" content="Playable games from the Flipper v2.0 lyric video, by Flipper x Teenwitch. Free in your browser.">
+<title>Flipper v2.0 Arcade</title>
+<link rel="icon" type="image/png" href="assets/icon.png">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Flipper v2.0 Arcade">
+<meta property="og:description" content="Play the five games from the Flipper v2.0 lyric video. Free in your browser, on your phone or computer.">
+<meta property="og:url" content="https://flipperarcade.github.io/">
+<meta property="og:image" content="https://flipperarcade.github.io/assets/preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="style.css?v=my8rksmk">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game" aria-label="Game screen"></canvas>
+  <button id="pauseBtn" class="corner" aria-label="Pause" hidden>II</button>
+
+  <section id="splash" class="screen" hidden>
+    <h1>FLIPPER<span>v2.0</span></h1>
+    <p class="how">THE ARCADE</p>
+    <button id="press" class="big">PRESS START</button>
+    <p class="credit">Flipper x Teenwitch<i> / </i><br>Prod, mix &amp; master by Teenwitch</p>
+  </section>
+
+  <section id="menu" class="screen">
+    <button id="sound" class="corner snd">SOUND: ON</button>
+    <h1>FLIPPER v2.0</h1>
+    <p class="how">CHOOSE YOUR GAME</p>
+    <div id="games"></div>
+    <p class="credit">Flipper x Teenwitch<i> / </i><br>Prod, mix &amp; master by Teenwitch</p>
+  </section>
+
+  <section id="title" class="screen" hidden>
+    <button id="back" class="corner left">MENU</button>
+    <h1 id="name"></h1>
+    <canvas id="hero" width="230" height="270" aria-hidden="true"></canvas>
+    <p class="lead" id="lead"></p>
+    <p class="how move" id="how"></p>
+    <button id="start" class="big">START</button>
+    <p class="how gold" id="tip"></p>
+    <p class="credit">Flipper v2.0<i> / </i><br>Flipper x Teenwitch<i> / </i><br>Prod, mix &amp; master by Teenwitch</p>
+  </section>
+
+  <section id="paused" class="screen" hidden>
+    <h2>PAUSED</h2>
+    <button id="resume" class="big">RESUME</button>
+    <button id="mute">SOUND: ON</button>
+    <button id="quit">GAME MENU</button>
+  </section>
+
+  <section id="over" class="screen" hidden>
+    <h2 id="overTitle"></h2>
+    <img id="loseImg" src="assets/lose.png" alt="" hidden>
+    <p class="rank" id="rank"></p>
+    <dl>
+      <div><dt>SCORE</dt><dd id="oScore"></dd></div>
+      <div><dt>BEST</dt><dd id="oBest"></dd></div>
+      <div><dt id="lWords"></dt><dd id="oWords"></dd></div>
+      <div><dt id="lOpps"></dt><dd id="oOpps"></dd></div>
+    </dl>
+    <button id="again" class="big">PLAY AGAIN</button>
+    <button id="share">DOWNLOAD MY SCORE</button>
+    <div class="row"><a class="btn" href="https://youtu.be/_rwP2XR4gmI" target="_blank" rel="noopener">WATCH VIDEO</a><button id="home">GAME MENU</button></div>
+  </section>
+  <section id="card" class="screen" hidden>
+    <p>Hold the picture to save it.</p>
+    <img id="cardImg" alt="Your score">
+    <button id="cardClose">BACK</button>
+  </section>
+</main>
+<script src="assets/data.js?v=my8rksmk"></script>
+<script src="assets/sfx.js?v=my8rksmk"></script>
+<script src="assets/thumbs.js?v=my8rksmk"></script>
+<script src="assets/rpg.js?v=my8rksmk"></script>
+<script src="core.js?v=my8rksmk"></script>
+<script src="chronicle.js?v=my8rksmk"></script>
+<script src="jumpin.js?v=my8rksmk"></script>
+<script src="munch.js?v=my8rksmk"></script>
+<script src="opps.js?v=my8rksmk"></script>
+<script src="squadron.js?v=my8rksmk"></script>
+<script>ARC.boot()</script>
+</body>
+</html>
